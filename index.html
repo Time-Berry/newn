@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050713" />
+  <meta name="description" content="TIME AURA — explore time, space, physics, and the realities hidden inside the universe." />
+  <title>TIME AURA — Beyond the Ordinary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="TIME AURA home">
+      <span class="brand-mark"><i></i><i></i><i></i></span>
+      <span>TIME<span class="brand-light"> AURA</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#explore">Explore</a>
+      <a href="#featured">Featured</a>
+      <a href="#observatory">Observatory</a>
+      <a href="#profile">Creator</a>
+      <a href="#about">About</a>
+      <a class="nav-cta" href="#transmission">Join the signal <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero section-shell">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse-dot"></span> AN OPEN ATLAS OF THE UNIVERSE</div>
+        <h1>THE UNIVERSE<br>IS <span class="gradient-word">NOT</span><br>WHAT IT SEEMS<span class="hero-period">.</span></h1>
+        <p class="hero-intro">A place to question reality, explore the physics of time, and follow ideas to the edge of what we know.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#explore">Enter the unknown <span>↗</span></a>
+          <a class="text-link" href="#featured"><span class="play-icon">▶</span> Discover the latest</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>01</strong><span>Curiosity first</span></div>
+          <div><strong>∞</strong><span>Questions ahead</span></div>
+          <div><strong>2026</strong><span>Field notes</span></div>
+        </div>
+      </div>
+      <div class="hero-art reveal">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="planet-glow"></div>
+        <div class="planet">
+          <div class="planet-shade"></div><div class="planet-ring"></div>
+        </div>
+        <div class="orbit-label label-top"><span>SPACE / TIME</span><b>01 — 04</b></div>
+        <div class="orbit-label label-bottom"><span>OBSERVE</span><b>BEYOND</b></div>
+        <div class="coordinate coord-one">28° 36' N<br>77° 12' E</div>
+        <div class="coordinate coord-two">FIG. 001<br>THE UNKNOWN</div>
+        <div class="tiny-star star-one"></div><div class="tiny-star star-two"></div><div class="tiny-star star-three"></div>
+      </div>
+      <div class="hero-bottomline"><span>SCROLL TO EXPLORE</span><span class="line"></span><span>EST. IN CURIOSITY</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Topics">
+      <div class="ticker-track">
+        <span>TIME DILATION <b>✳</b></span><span>BLACK HOLES <b>✳</b></span><span>QUANTUM REALITY <b>✳</b></span><span>SPACE-TIME <b>✳</b></span><span>TIME LOOPS <b>✳</b></span>
+        <span>TIME DILATION <b>✳</b></span><span>BLACK HOLES <b>✳</b></span><span>QUANTUM REALITY <b>✳</b></span><span>SPACE-TIME <b>✳</b></span><span>TIME LOOPS <b>✳</b></span>
+      </div>
+    </section>
+
+    <section class="section-shell explore-section" id="explore">
+      <div class="section-heading reveal">
+        <div><div class="eyebrow"><span class="section-index">01</span> THE KNOWLEDGE ARCHIVE</div><h2>Choose a <span class="serif-accent">dimension.</span></h2></div>
+        <p>Big questions. Clear explanations. No limits on curiosity.</p>
+      </div>
+      <div class="topic-grid">
+        <a class="topic-card topic-large reveal" href="#featured">
+          <div class="card-top"><span>01 / COSMOLOGY</span><span class="arrow-circle">↗</span></div>
+          <div class="topic-visual cosmos-visual"><div class="mini-planet"></div><div class="mini-orbit"></div><span class="visual-cross">+</span></div>
+          <div><h3>Space &amp; the cosmos</h3><p>Galaxies, black holes, wormholes and the architecture of everything.</p></div>
+          <span class="card-foot">EXPLORE THE COSMOS <b>→</b></span>
+        </a>
+        <a class="topic-card reveal" href="#featured">
+          <div class="card-top"><span>02 / TEMPORAL PHYSICS</span><span class="arrow-circle">↗</span></div>
+          <div class="topic-visual time-visual"><div class="time-rings"></div><span class="time-symbol">t</span></div>
+          <div><h3>The nature of time</h3><p>Relativity, time dilation and the arrow of time.</p></div>
+          <span class="card-foot">FOLLOW TIME <b>→</b></span>
+        </a>
+        <a class="topic-card reveal" href="#featured">
+          <div class="card-top"><span>03 / REALITY STUDIES</span><span class="arrow-circle">↗</span></div>
+          <div class="topic-visual reality-visual"><div class="cube-shape"></div><span class="visual-cross">+</span></div>
+          <div><h3>Time realities</h3><p>Thought experiments, paradoxes and the edges of possibility.</p></div>
+          <span class="card-foot">QUESTION REALITY <b>→</b></span>
+        </a>
+        <a class="topic-card reveal" href="#featured">
+          <div class="card-top"><span>04 / FRONTIER SCIENCE</span><span class="arrow-circle">↗</span></div>
+          <div class="topic-visual quantum-visual"><div class="quantum-dot"></div><div class="quantum-wave"></div></div>
+          <div><h3>Quantum universe</h3><p>The strange rules that govern the very small.</p></div>
+          <span class="card-foot">GO MICROSCOPIC <b>→</b></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="feature-section" id="featured">
+      <div class="section-shell feature-layout">
+        <div class="feature-art reveal">
+          <div class="feature-orbit f-orbit-one"></div><div class="feature-orbit f-orbit-two"></div>
+          <div class="feature-core"><span>TIME</span><b>↗</b></div>
+          <div class="feature-caption">A STUDY OF<br>THE FOURTH DIMENSION</div>
+          <span class="feature-number">T — 001</span>
+        </div>
+        <div class="feature-copy reveal">
+          <div class="eyebrow"><span class="section-index">02</span> FEATURED FIELD NOTE</div>
+          <div class="feature-tag">TIME / REALITIES</div>
+          <h2>What if time<br>is more than<br>a <span class="serif-accent">clock?</span></h2>
+          <p>We experience time as a steady flow — seconds becoming minutes, moments becoming memories. But physics paints a stranger picture. Time can stretch, clocks can disagree, and space and time are woven into one structure: spacetime.</p>
+          <div class="feature-details"><span>READING TIME <b>06 MIN</b></span><span>FILE <b>001-A</b></span></div>
+          <a class="button button-outline" href="#transmission">Explore the idea <span>↗</span></a>
+          <p class="small-note">Replace this feature with your own article link when publishing.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="observatory section-shell" id="observatory">
+      <div class="section-heading reveal">
+        <div><div class="eyebrow"><span class="section-index">03</span> THE OBSERVATORY</div><h2>Look closer.<br><span class="serif-accent">Think bigger.</span></h2></div>
+        <p>A living collection of ideas, questions and discoveries worth exploring.</p>
+      </div>
+      <div class="observatory-grid">
+        <article class="obs-card obs-wide reveal">
+          <div class="obs-image image-blackhole"><div class="blackhole-ring"></div><span>FIG 01 — GRAVITY WELL</span></div>
+          <div class="obs-content"><span class="obs-category">ASTROPHYSICS · 08 MIN</span><h3>When gravity bends the path of light</h3><p>Explore how massive objects shape the geometry of spacetime.</p><a href="#transmission">Open field note <b>↗</b></a></div>
+        </article>
+        <article class="obs-card reveal">
+          <div class="obs-image image-waves"><div class="wave-lines"></div><span>FIG 02 — FREQUENCY</span></div>
+          <div class="obs-content"><span class="obs-category">QUANTUM · 05 MIN</span><h3>A universe of probabilities</h3><p>Why the microscopic world refuses to behave like everyday life.</p><a href="#transmission">Open field note <b>↗</b></a></div>
+        </article>
+        <article class="obs-card reveal">
+          <div class="obs-image image-clock"><div class="clock-face"><i></i></div><span>FIG 03 — TIME FLOW</span></div>
+          <div class="obs-content"><span class="obs-category">RELATIVITY · 07 MIN</span><h3>Do all clocks measure the same time?</h3><p>Speed and gravity can change how time is measured.</p><a href="#transmission">Open field note <b>↗</b></a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <div class="quote-mark">“</div>
+      <blockquote class="reveal">The important thing is<br>to never stop <span class="serif-accent">questioning.</span></blockquote>
+      <p>— A PRINCIPLE OF TIME AURA</p>
+    </section>
+
+    <section class="transmission-section section-shell" id="transmission">
+      <div class="transmission-panel reveal">
+        <div class="transmission-orb"></div>
+        <div class="eyebrow"><span class="pulse-dot"></span> OPEN CHANNEL / 004</div>
+        <h2>Have a question<br>about <span class="serif-accent">reality?</span></h2>
+        <p>Send a thought, a theory, or a question you'd like to see explored. Curiosity starts conversations.</p>
+        <form class="question-form" id="questionForm">
+          <label class="sr-only" for="questionInput">Your question</label>
+          <input id="questionInput" type="text" placeholder="What have you always wondered about?" maxlength="240" required>
+          <button type="submit" aria-label="Submit question">SEND <span>↗</span></button>
+        </form>
+        <p class="form-hint" id="formHint">This demo opens your email app. Connect a form service to collect questions online.</p>
+      </div>
+    </section>
+
+
+    <section class="profile-section section-shell" id="profile">
+      <div class="section-heading reveal">
+        <div><div class="eyebrow"><span class="section-index">05</span> THE CREATOR / PROFILE</div><h2>A mind in <span class="serif-accent">motion.</span></h2></div>
+        <p>TIME AURA is also a record of learning, building, and turning curiosity into real work.</p>
+      </div>
+      <div class="profile-grid">
+        <article class="profile-main reveal">
+          <span class="profile-kicker">CREATOR'S LOG · 001</span>
+          <div class="profile-monogram">TA<span>✳</span></div>
+          <h3>The person behind<br>the questions.</h3>
+          <p>A student passionate about science, mathematics, programming and technology. TIME AURA represents a journey of learning, questioning, exploring and creating.</p>
+          <div class="profile-tags"><span>SCIENCE</span><span>MATHEMATICS</span><span>PROGRAMMING</span><span>EXPLORATION</span></div>
+        </article>
+        <div class="profile-stats">
+          <article class="stat-card reveal"><span>ACADEMIC BACKGROUND</span><strong>CBSE</strong><p>School learning · Science · Mathematics</p></article>
+          <article class="stat-card reveal"><span>AREAS OF INTEREST</span><strong>STEM + CODE</strong><p>Physics, computer science and technology</p></article>
+          <article class="stat-card reveal"><span>THE BIG PICTURE</span><strong>RESEARCH</strong><p>Build useful projects and explore scientific ideas</p></article>
+          <article class="stat-card reveal"><span>CREATOR'S MOTTO</span><strong>ANOTHER P.O.V.</strong><p>Look at familiar questions from a new angle</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="roadmap-section">
+      <div class="section-shell">
+        <div class="section-heading reveal">
+          <div><div class="eyebrow"><span class="section-index">06</span> THE LONG GAME</div><h2>From curiosity<br>to <span class="serif-accent">creation.</span></h2></div>
+          <p>A living roadmap. Progress is built one concept, one experiment and one project at a time.</p>
+        </div>
+        <div class="roadmap">
+          <article class="road-step reveal"><span>01</span><div><h3>Strong foundations</h3><p>Develop knowledge in mathematics, science and logical reasoning.</p></div><b>FOUNDATION</b></article>
+          <article class="road-step reveal"><span>02</span><div><h3>Programming</h3><p>Learn Python, computational thinking and software development.</p></div><b>CODE</b></article>
+          <article class="road-step reveal"><span>03</span><div><h3>Build projects</h3><p>Create websites, applications and technology projects that solve real problems.</p></div><b>CREATE</b></article>
+          <article class="road-step reveal"><span>04</span><div><h3>Computer science</h3><p>Pursue higher education and deepen understanding of computer science.</p></div><b>ADVANCE</b></article>
+          <article class="road-step reveal"><span>05</span><div><h3>Research &amp; innovation</h3><p>Explore scientific research, ask original questions and test ideas carefully.</p></div><b>DISCOVER</b></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="universe-section section-shell" id="universe">
+      <div class="section-heading reveal">
+        <div><div class="eyebrow"><span class="section-index">07</span> TIME AURA UNIVERSE</div><h2>Six doors into<br>the <span class="serif-accent">unknown.</span></h2></div>
+        <p>Explore the mysteries of our universe, from the nature of time to the extreme environments of space.</p>
+      </div>
+      <div class="universe-grid">
+        <article class="universe-tile reveal"><span>01 / RELATIVITY</span><b>⏳</b><h3>Time &amp; relativity</h3><p>Time dilation, Einstein's relativity, gravity and spacetime.</p></article>
+        <article class="universe-tile reveal"><span>02 / CAUSALITY</span><b>↻</b><h3>Time loops</h3><p>Hypothetical timelines, causality and time paradoxes.</p></article>
+        <article class="universe-tile reveal"><span>03 / GRAVITY</span><b>◉</b><h3>Black holes</h3><p>Event horizons, singularities and extreme gravity.</p></article>
+        <article class="universe-tile reveal"><span>04 / THEORY</span><b>◎</b><h3>Wormholes</h3><p>Theoretical shortcuts through spacetime.</p></article>
+        <article class="universe-tile reveal"><span>05 / QUANTA</span><b>⚛</b><h3>Quantum physics</h3><p>Quantum mechanics, particles and uncertainty.</p></article>
+        <article class="universe-tile reveal"><span>06 / EXPLORATION</span><b>✦</b><h3>Space exploration</h3><p>Galaxies, stars, planets and cosmic discoveries.</p></article>
+      </div>
+    </section>
+
+    <section class="ideas-section">
+      <div class="section-shell ideas-layout">
+        <div class="reveal"><div class="eyebrow"><span class="section-index">08</span> PERSONAL IDEAS / HYPOTHESES</div><h2>Beyond what<br>we <span class="serif-accent">know.</span></h2></div>
+        <div class="ideas-copy reveal"><p>Science begins with curiosity. This section is dedicated to original thoughts, hypotheses and interpretations about time, space and the universe.</p><p>Established scientific knowledge and personal speculation should always be presented separately. An interesting idea is a starting point — evidence and careful reasoning are how we examine it.</p><a class="text-link" href="#transmission">Suggest a question <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="tech-section section-shell" id="technology">
+      <div class="section-heading reveal">
+        <div><div class="eyebrow"><span class="section-index">09</span> TECHNOLOGY &amp; DEVELOPMENT</div><h2>Ideas made <span class="serif-accent">real.</span></h2></div>
+        <p>Learning tools, building digital experiences and understanding emerging technology.</p>
+      </div>
+      <div class="tech-grid">
+        <article class="tech-card reveal"><span>01</span><b>Py</b><h3>Python development</h3><p>Programming logic, problem solving and software development.</p></article>
+        <article class="tech-card reveal"><span>02</span><b>&lt;/&gt;</b><h3>Web development</h3><p>HTML, CSS, JavaScript and thoughtful digital experiences.</p></article>
+        <article class="tech-card reveal"><span>03</span><b>AI</b><h3>Artificial intelligence</h3><p>Exploring AI, machine learning and emerging technologies.</p></article>
+        <article class="tech-card reveal"><span>04</span><b>⌘</b><h3>Build &amp; experiment</h3><p>Projects, prototypes, creative experiments and lessons learned.</p></article>
+      </div>
+    </section>
+
+    <section class="about-section section-shell" id="about">
+      <div class="about-left reveal"><div class="eyebrow"><span class="section-index">04</span> WHY TIME AURA?</div><h2>Curiosity has<br>no <span class="serif-accent">finish line.</span></h2></div>
+      <div class="about-right reveal"><p>TIME AURA is an independent learning space built around science, time, space and the questions that make us look twice at reality.</p><p>It is a growing archive — made to learn in public, share ideas, and make complex concepts feel approachable without making them less fascinating.</p><div class="signature">STAY CURIOUS <span>✳</span></div></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main section-shell"><a class="brand footer-brand" href="#home"><span class="brand-mark"><i></i><i></i><i></i></span><span>TIME<span class="brand-light"> AURA</span></span></a><p>AN ATLAS FOR THE CURIOUS MIND.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></div>
+    <div class="footer-bottom section-shell"><span>© 2026 TIME AURA. BUILT FOR THE CURIOUS.</span><span>SPACE · TIME · REALITIES</span></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
